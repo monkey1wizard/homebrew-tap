@@ -8,21 +8,21 @@ class Gal < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.5/gal-v0.3.5-darwin-arm64.tar.gz"
-      sha256 "5141bb652353e65f70e8abba7a5586e5f9f7d76437a6378ee5ffc9622db55a3b"
+      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.6/gal-v0.3.6-darwin-arm64.tar.gz"
+      sha256 "97f69910fda0dba68486ab6bbe2bfc9a669c010b0f354ef5b981663e10de7718"
     else
-      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.5/gal-v0.3.5-darwin-x64.tar.gz"
-      sha256 "2fb9fa1e0db3ca712369665a6a3714caf2ad199f8c0f9caab6b07169c5a38b3f"
+      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.6/gal-v0.3.6-darwin-x64.tar.gz"
+      sha256 "231cda708489b92bc0e14a20c0b863587b9571f829b94067dac5883655ec7c8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.5/gal-v0.3.5-linux-arm64.tar.gz"
-      sha256 "d902bcfb42ed207aaa3b75075e1a16652f9106aac538a74cc90a15207523979e"
+      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.6/gal-v0.3.6-linux-arm64.tar.gz"
+      sha256 "793f736768411a01dfc87128db9ffe411e731732d19cab665e3f5824360622a7"
     else
-      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.5/gal-v0.3.5-linux-x64.tar.gz"
-      sha256 "4277f8c99be8fab5ab7fa285e6ddf6cb1056a1ec3da578861f52d9d47e7852e3"
+      url "https://github.com/monkey1wizard/golem-agents-legion/releases/download/v0.3.6/gal-v0.3.6-linux-x64.tar.gz"
+      sha256 "894914d2fa263338629582115492e5dd07a73c2668bc775a0b9ec951cf4a4914"
     end
   end
 
